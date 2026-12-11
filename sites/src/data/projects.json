@@ -171,5 +171,35 @@
     ],
     "taxID": "B79463824",
     "founder": "Eneko Arizmendi Bujedo"
+  },
+  {
+    "slug": "radunor",
+    "subdomain": "radunor.easyleads.es",
+    "website": "https://piscinasgaldakao.es",
+    "name": "Radunor",
+    "tagline": "Construcción, reforma y mantenimiento de piscinas en Galdakao",
+    "description": "Empresa de piscinas en Galdakao (Bizkaia) que cubre el ciclo completo de la instalación: obra nueva de hormigón o poliéster, piscinas sin obra, reformas, mantenimiento, equipamiento y tratamiento del agua, con visita técnica y presupuesto en 24 horas.",
+    "nap": {
+      "streetAddress": "P.I. Erletxe, Plataforma H, Pabellón 1",
+      "addressLocality": "Galdakao",
+      "postalCode": "48960",
+      "addressCountry": "ES",
+      "telephone": "+34 946 98 34 37",
+      "latitude": 43.23512674554308,
+      "longitude": -2.7916277134508203
+    },
+    "sameAs": [
+      "https://www.delimpieza.es/empresa/radunor-galdakao-7528346/",
+      "https://www.elreformista.com/reformista/radunor-galdakao-7528345/",
+      "https://planreforma.com/directorio/profesionales/radunor/42205/",
+      "https://publisur.net/empresa/radunor",
+      "https://www.cylex.es/galdakao/radunor-14674047.html",
+      "https://sites.google.com/view/piscinasengaldakao-radunor",
+      "https://es.pinterest.com/radunor/",
+      "https://radunor.tumblr.com/post/834657754778091520",
+      "https://linktr.ee/radunor.linktreeradunor"
+    ],
+    "taxID": "B48739627",
+    "founder": "Gonzalo Perez Aldekoa"
   }
 ]

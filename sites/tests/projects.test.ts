@@ -2,8 +2,8 @@ import { describe, it, expect } from 'vitest';
 import { projects, getProjectBySlug, getAllSlugs } from '../src/lib/projects';
 
 describe('projects data loader', () => {
-  it('loads exactly 8 projects', () => {
-    expect(projects).toHaveLength(8);
+  it('loads exactly 9 projects', () => {
+    expect(projects).toHaveLength(9);
   });
 
   it('finds a project by slug', () => {
@@ -26,6 +26,7 @@ describe('projects data loader', () => {
       'amalau',
       'pasteleriasanturtzi',
       'arabar',
+      'radunor',
     ]);
   });
 
