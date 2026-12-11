@@ -82,10 +82,11 @@ CI de este repo nunca lo toca.
 | fotobizkaia | xn--fotobarrea-19a.com | 1 | ✓ | |
 | amalau | amalau.es | 5 | ✓ | `sameAs` añadido 2026-08-27 (TripAdvisor, Facebook, EspacioRural, ClubRural, GuiaRural); **discrepancia de teléfono** sin resolver: los directorios públicos muestran `605 77 19 33`, `projects.json` tiene `+34 695 50 19 79` — decisión del usuario 2026-08-27: mantener `695 50 19 79` (se asume línea actual/nueva) |
 | pasteleriasanturtzi | pasteleriasanturtzi.com | 2 | ✓ | |
+| torvado | impermeabilizaciongetxo.es | 15 | ✓ | alta 2026-12-11; teléfono sin prefijo, tal como lo dio el usuario; CIF en `taxID` |
 | radunor | piscinasgaldakao.es | 9 | ✓ | alta 2026-12-11; NAP con geo, taxID y founder. Email del NAP no publicado |
 | arabar | arabarstudio.es | 9 | ✓ | alta 2026-12-11; añade `geo`, `taxID` (CIF) y `founder` opcionales al JSON-LD. Email del NAP (goazendigital@gmail.com) NO publicado: la web usa hola@arabarstudio.es |
 
-Los 9 proyectos tienen al menos un post de apoyo publicado en los 4 canales
+Los 10 proyectos tienen al menos un post de apoyo publicado en los 4 canales
 — ver `data/blogger_published.json` y `data/tumblr_published.json` para las
 URLs publicadas por post.
 
@@ -113,3 +114,5 @@ URLs publicadas por post.
   todos opcionales. `sameAs` vacío en el alta. Post de apoyo en los 4 canales.
 - **2026-12-11** (arabar): `sameAs` con 9 perfiles aportados por el usuario (Cylex, NegociosCerca, QdQ, Hotfrog, Gravatar, Issuu, Medium, Pinterest, Tumblr propio).
 - **2026-12-11** (radunor): alta de Radunor (Piscinas Galdakao) con 9 `sameAs` aportados por el usuario y post de apoyo en los 4 canales.
+- **2026-12-11** (torvado): alta de Torvado (Impermeabilizaciones Getxo) con 15 `sameAs` y post de apoyo en los 4 canales.
+- **2026-12-11** (norma de transcripción): el NAP se copia LITERALMENTE como lo da el usuario, sin normalizar localidad ni formato de teléfono. Corregidos arabar (localidad `Laguardia, Álava`, teléfono `+34945492315`) y radunor (localidad `Biscay`, teléfono `+34946983437`).

@@ -151,10 +151,10 @@
     "description": "Estudio pequeño de diseño y marketing digital con sede en Laguardia, Álava. Trabaja identidad visual, diseño web y SEO local con bodegas, pequeños productores, alojamientos rurales, comercios y pymes de Rioja Alavesa, Vitoria-Gasteiz y Logroño.",
     "nap": {
       "streetAddress": "Carretera Lapuebla, Lapuebla Errepidea, 5, Pabellón 3",
-      "addressLocality": "Laguardia",
+      "addressLocality": "Laguardia, Álava",
       "postalCode": "01300",
       "addressCountry": "ES",
-      "telephone": "+34 945 49 23 15",
+      "telephone": "+34945492315",
       "latitude": 42.54565070790666,
       "longitude": -2.577671047413893
     },
@@ -181,10 +181,10 @@
     "description": "Empresa de piscinas en Galdakao (Bizkaia) que cubre el ciclo completo de la instalación: obra nueva de hormigón o poliéster, piscinas sin obra, reformas, mantenimiento, equipamiento y tratamiento del agua, con visita técnica y presupuesto en 24 horas.",
     "nap": {
       "streetAddress": "P.I. Erletxe, Plataforma H, Pabellón 1",
-      "addressLocality": "Galdakao",
+      "addressLocality": "Biscay",
       "postalCode": "48960",
       "addressCountry": "ES",
-      "telephone": "+34 946 98 34 37",
+      "telephone": "+34946983437",
       "latitude": 43.23512674554308,
       "longitude": -2.7916277134508203
     },
@@ -201,5 +201,40 @@
     ],
     "taxID": "B48739627",
     "founder": "Gonzalo Perez Aldekoa"
+  },
+  {
+    "slug": "torvado",
+    "subdomain": "torvado.easyleads.es",
+    "website": "https://impermeabilizaciongetxo.es",
+    "name": "Torvado",
+    "tagline": "Impermeabilización de terrazas, tejados, fachadas y sótanos en Getxo",
+    "description": "Empresa de impermeabilización en Getxo con más de 20 años de experiencia: terrazas, tejados, cubiertas, fachadas y sótanos, tratamiento de humedades por capilaridad y condensación, e impermeabilización líquida y poliurea, con visita previa y presupuesto a medida para la margen derecha de la ría.",
+    "nap": {
+      "streetAddress": "Mayor Kalea, 22 Bis, 1º planta, Dpto. 15C",
+      "addressLocality": "Areeta / Las Arenas, Bizkaia",
+      "postalCode": "48930",
+      "addressCountry": "ES",
+      "telephone": "946983249",
+      "latitude": 43.3263827,
+      "longitude": -3.01225
+    },
+    "sameAs": [
+      "https://www.cylex.es/getxo/torvado-14671185.html",
+      "https://www.qdq.com/torvado-1241457",
+      "https://www.europages.es/de/firma/torvado-22426191",
+      "https://www.youtube.com/@torvadogetxo",
+      "https://linktr.ee/torvado",
+      "https://www.cronoshare.com/croner-5644730-torvado",
+      "https://www.habitissimo.es/pro/torvado",
+      "https://www.homify.es/expertos/10052096/torvado",
+      "https://planreforma.com/directorio/profesionales/torvado/42132/",
+      "https://theorg.com/org/torvado",
+      "https://issuu.com/torvado",
+      "https://es.trustpilot.com/review/impermeabilizaciongetxo.es",
+      "https://publisur.net/empresa/torvado",
+      "https://sites.google.com/view/torvado-getxo",
+      "https://www.elreformista.com/reformista/torvado-getxo-7528175/"
+    ],
+    "taxID": "A48674907"
   }
 ]
