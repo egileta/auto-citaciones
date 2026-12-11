@@ -141,5 +141,25 @@
       "https://www.instagram.com/atenea.pasteleria",
       "https://www.facebook.com/pastelesatenea"
     ]
+  },
+  {
+    "slug": "arabar",
+    "subdomain": "arabar.easyleads.es",
+    "website": "https://arabarstudio.es",
+    "name": "Arabar Studio",
+    "tagline": "Marketing digital, SEO y diseño web en Laguardia (Rioja Alavesa)",
+    "description": "Estudio pequeño de diseño y marketing digital con sede en Laguardia, Álava. Trabaja identidad visual, diseño web y SEO local con bodegas, pequeños productores, alojamientos rurales, comercios y pymes de Rioja Alavesa, Vitoria-Gasteiz y Logroño.",
+    "nap": {
+      "streetAddress": "Carretera Lapuebla, Lapuebla Errepidea, 5, Pabellón 3",
+      "addressLocality": "Laguardia",
+      "postalCode": "01300",
+      "addressCountry": "ES",
+      "telephone": "+34 945 49 23 15",
+      "latitude": 42.54565070790666,
+      "longitude": -2.577671047413893
+    },
+    "sameAs": [],
+    "taxID": "B79463824",
+    "founder": "Eneko Arizmendi Bujedo"
   }
 ]

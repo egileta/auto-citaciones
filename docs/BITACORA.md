@@ -71,7 +71,7 @@ subdominios de proyecto. Verificado en vivo el 2026-08-27 con `curl`.
 añadirse a mano en `easy-leads/public/robots.txt` (repo y push aparte) — la
 CI de este repo nunca lo toca.
 
-## Registro de proyectos (estado a 2026-08-27)
+## Registro de proyectos (estado a 2026-12-11)
 
 | slug | website | sameAs | teléfono | notas |
 |---|---|---|---|---|
@@ -82,8 +82,9 @@ CI de este repo nunca lo toca.
 | fotobizkaia | xn--fotobarrea-19a.com | 1 | ✓ | |
 | amalau | amalau.es | 5 | ✓ | `sameAs` añadido 2026-08-27 (TripAdvisor, Facebook, EspacioRural, ClubRural, GuiaRural); **discrepancia de teléfono** sin resolver: los directorios públicos muestran `605 77 19 33`, `projects.json` tiene `+34 695 50 19 79` — decisión del usuario 2026-08-27: mantener `695 50 19 79` (se asume línea actual/nueva) |
 | pasteleriasanturtzi | pasteleriasanturtzi.com | 2 | ✓ | |
+| arabar | arabarstudio.es | 0 *(pendiente)* | ✓ | alta 2026-12-11; añade `geo`, `taxID` (CIF) y `founder` opcionales al JSON-LD. Email del NAP (goazendigital@gmail.com) NO publicado: la web usa hola@arabarstudio.es |
 
-Los 7 proyectos tienen al menos un post de apoyo publicado en los 4 canales
+Los 8 proyectos tienen al menos un post de apoyo publicado en los 4 canales
 — ver `data/blogger_published.json` y `data/tumblr_published.json` para las
 URLs publicadas por post.
 
@@ -106,3 +107,6 @@ URLs publicadas por post.
   amalau, localizados por búsqueda/verificación web en vivo (se descarta
   TopRural — ahora redirige 301 a VRBO y ya no existe como directorio
   propio; se descartan Nekatur y Ecoturismo.com — 404, listados de baja).
+- **2026-12-11**: alta de arabar (Arabar Studio, Laguardia). `projects.json` y el
+  JSON-LD admiten ahora `nap.latitude/longitude` (→ `geo`), `taxID` y `founder`,
+  todos opcionales. `sameAs` vacío en el alta. Post de apoyo en los 4 canales.

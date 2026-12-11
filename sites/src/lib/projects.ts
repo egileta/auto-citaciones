@@ -6,6 +6,8 @@ export interface ProjectNap {
   postalCode: string;
   addressCountry: string;
   telephone: string;
+  latitude?: number;
+  longitude?: number;
 }
 
 export interface Project {
@@ -17,6 +19,8 @@ export interface Project {
   description: string;
   nap: ProjectNap;
   sameAs: string[];
+  taxID?: string;
+  founder?: string;
 }
 
 export const projects: Project[] = projectsData as Project[];

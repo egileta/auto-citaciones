@@ -14,3 +14,17 @@ describe('buildLocalBusinessJsonLd', () => {
     expect(jsonLd.sameAs as string[]).toContain('https://www.linkedin.com/company/easy-seo-vizcaya');
   });
 });
+
+describe('buildLocalBusinessJsonLd optional fields', () => {
+  it('adds geo, taxID and founder only when the project defines them', () => {
+    const withExtras = buildLocalBusinessJsonLd(getProjectBySlug('arabar')!, 'https://arabar.easyleads.es');
+    expect(withExtras.geo).toEqual({ '@type': 'GeoCoordinates', latitude: 42.54565070790666, longitude: -2.577671047413893 });
+    expect(withExtras.taxID).toBe('B79463824');
+    expect(withExtras.founder).toEqual({ '@type': 'Person', name: 'Eneko Arizmendi Bujedo' });
+
+    const plain = buildLocalBusinessJsonLd(getProjectBySlug('easyseo')!, 'https://easyseo.easyleads.es');
+    expect(plain).not.toHaveProperty('geo');
+    expect(plain).not.toHaveProperty('taxID');
+    expect(plain).not.toHaveProperty('founder');
+  });
+});
