@@ -158,7 +158,17 @@
       "latitude": 42.54565070790666,
       "longitude": -2.577671047413893
     },
-    "sameAs": [],
+    "sameAs": [
+      "https://www.cylex.es/laguardia/arabar-studio-14674655.html",
+      "https://negocioscerca.es/empresa/arabar-studio-laguardia",
+      "https://www.qdq.com/arabar-studio-1242962",
+      "https://www.hotfrog.es/company/AaJHvOnEcAGPgagtuoYz1A/arabar-studio/laguardia/advertising-services",
+      "https://gravatar.com/personlucky7fa72e80d7",
+      "https://issuu.com/arabarstudio",
+      "https://medium.com/@arabar_studio",
+      "https://www.pinterest.com/arabarstudio/",
+      "https://arabarstudio.tumblr.com"
+    ],
     "taxID": "B79463824",
     "founder": "Eneko Arizmendi Bujedo"
   }
