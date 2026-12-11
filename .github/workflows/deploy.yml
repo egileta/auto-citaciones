@@ -131,13 +131,13 @@ jobs:
         env:
           SITE_TARGET: cloudflare
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
-      - uses: cloudflare/pages-action@v1
+      # cloudflare/pages-action was removed upstream; wrangler-action is its replacement.
+      - uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: ${{ secrets.CLOUDFLARE_PAGES_PROJECT }}
           workingDirectory: sites
-          directory: dist
+          command: pages deploy dist --project-name=${{ secrets.CLOUDFLARE_PAGES_PROJECT }} --branch=main
 
   deploy-github:
     needs: [blogger-publish, tumblr-publish]
